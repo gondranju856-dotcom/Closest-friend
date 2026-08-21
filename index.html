@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>You Didn't Lose Me ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+    <main class="app">
+
+        <!-- OPENING SCREEN -->
+        <section id="welcome" class="screen active">
+
+            <div class="heart">♡</div>
+
+            <p class="small-text">A little something for you...</p>
+
+            <h1>
+                You<br>
+                Didn't<br>
+                Lose Me.
+            </h1>
+
+            <p class="subtitle">
+                Before you read anything...
+                stay till the end, okay?
+            </p>
+
+            <button onclick="nextScreen('message')">
+                I promise → 
+            </button>
+
+        </section>
+
+
+        <!-- FIRST MESSAGE -->
+        <section id="message" class="screen">
+
+            <p class="small-text">There's something I want you to know...</p>
+
+            <h2>
+                I know you've felt<br>
+                like I've gone far away.
+            </h2>
+
+            <p class="text">
+                Maybe since things changed in my life,
+                you've started feeling like our friendship
+                isn't the same anymore.
+            </p>
+
+            <p class="text">
+                And maybe you've wondered if you still
+                have the same place in my life.
+            </p>
+
+            <button onclick="nextScreen('promise')">
+                Keep reading →
+            </button>
+
+        </section>
+<!-- REASSURANCE -->
+<section id="reassurance" class="screen">
+
+    <div class="heart">🫂</div>
+
+    <p class="small-text">I READ YOUR ANSWERS</p>
+
+    <h2>
+        Thank you for being honest,
+        Pagaliii.
+    </h2>
+
+    <div class="note-card">
+
+        <p>
+            Whatever you answered, I'm not angry.
+        </p>
+
+        <p>
+            I asked because I genuinely want to know
+            how our friendship feels to you.
+        </p>
+
+        <p>
+            If you've felt that I've become distant,
+            I'll listen.
+        </p>
+
+        <p>
+            If you've ever felt replaced,
+            I'll reassure you.
+        </p>
+
+        <p>
+            And if I've done something that hurt our
+            friendship, I want to understand it.
+        </p>
+
+        <p class="note-highlight">
+            I don't want a perfect friendship.
+            I want an honest one.
+        </p>
+
+    </div>
+
+    <button onclick="nextScreen('personalNote')">
+        There's something from me... →
+    </button>
+
+</section>
+
+        <!-- REASSURANCE -->
+        <section id="promise" class="screen">
+
+            <div class="heart">♥</div>
+
+            <h2>
+                So please remember this.
+            </h2>
+
+            <p class="text">
+                You don't have to compete with anyone
+                for your place in my life.
+            </p>
+
+            <p class="highlight">
+                My life getting bigger doesn't mean
+                your place became smaller.
+            </p>
+
+            <p class="text">
+                And if I've made you feel otherwise,
+                I genuinely want to understand.
+            </p>
+
+            <button onclick="nextScreen('things')">
+                There's more... →
+            </button>
+
+        </section>
+        <section id="personalNote" class="screen">
+
+    <p class="small-text">JUST FOR YOU</p>
+
+    <div class="heart">♡</div>
+
+    <h2>
+        Hey, <span class="nickname">Pagaliii</span>...
+    </h2>
+
+    <div class="note-card">
+
+        <p>
+            Hey listen, Pagaliii...
+        </p>
+
+        <p>
+            I know maybe I am changed a little.
+            Maybe things around me have changed too.
+        </p>
+
+        <p>
+            But please don't think that means I've gone
+            far away from you.
+        </p>
+
+        <p>
+            We didn't become close because of some random
+            coincidence. It happened because of our efforts,
+            our talks, and somehow... the way we understood
+            each other.
+        </p>
+
+        <p>
+            And now we're almost about to complete
+            <strong>one whole year of this friendship.</strong>
+        </p>
+
+        <p class="note-highlight">
+            That's not something I want to lose.
+        </p>
+
+        <p>
+            I am still your old friend, Pagaliii.
+            The same idiot who is here to annoy you,
+            listen to you, and be there when you need me.
+        </p>
+
+        <p>
+            So please don't feel like you have been
+            replaced or forgotten.
+        </p>
+
+        <p class="note-highlight">
+            I am not going anywhere.
+            And I'm not leaving you.
+        </p>
+
+        <p>
+            Maybe I won't always be perfect at showing it,
+            but your place in my life still matters to me.
+        </p>
+
+        <p>
+            And if I've ever made you feel otherwise,
+            I want you to tell me.
+            I'll listen.
+        </p>
+
+        <p>
+            Almost one year, Pagaliii.
+            Let's not let a misunderstanding make
+            us forget everything that brought us here. 🫂
+        </p>
+
+    </div>
+
+    <button onclick="nextScreen('finalPromise')">
+        One last thing →
+    </button>
+
+</section>
+<!-- FINAL PROMISE -->
+<section id="finalPromise" class="screen">
+
+    <div class="heart">♡</div>
+
+    <p class="small-text">ONE LAST THING</p>
+
+    <h2>
+        I don't promise<br>
+        that I'll never change.
+    </h2>
+
+    <div class="note-card">
+
+        <p>
+            Because people change.
+            Life changes.
+            Things around us change.
+        </p>
+
+        <p>
+            But I can promise something more important.
+        </p>
+
+        <p class="note-highlight">
+            I won't let change become distance
+            without trying to fix it.
+        </p>
+
+        <p>
+            If something feels wrong,
+            let's talk about it.
+        </p>
+
+        <p>
+            If you miss the old me,
+            tell me.
+        </p>
+
+        <p>
+            If you feel I'm going far away,
+            pull me back.
+        </p>
+
+        <p class="note-highlight">
+            Just don't silently convince yourself
+            that you lost your friend.
+        </p>
+
+    </div>
+
+    <button onclick="nextScreen('ending')">
+        I have one more thing to show you →
+    </button>
+
+</section>
+<!-- FINAL REVEAL -->
+<section id="ending" class="screen">
+
+    <div class="final-heart">♥</div>
+
+    <p class="small-text">PAGALIII...</p>
+
+    <h1 class="final-title">
+        You still<br>
+        have me.
+    </h1>
+
+    <p class="final-text">
+        Not because everything will always be perfect,
+        but because this friendship matters enough
+        to take care of.
+    </p>
+
+    <div class="forever-line">
+        Almost 1 year.
+        <br>
+        And hopefully many more memories. 🫂
+    </div>
+
+    <button onclick="showFinalMessage()">
+        One final surprise ❤️
+    </button>
+
+</section>
+<!-- SECRET MESSAGE -->
+<section id="secret" class="screen">
+
+    <div class="heart">💗</div>
+
+    <p class="small-text">YOU MADE IT</p>
+
+    <h2>
+        Okay Pagaliii...
+    </h2>
+
+    <p class="final-text">
+        You can stop worrying now. 😭
+    </p>
+
+    <p class="final-text">
+        Your idiot friend is still here.
+    </p>
+
+    <p class="note-highlight">
+        Same friendship.
+        New memories.
+        No disappearing.
+    </p>
+
+    <p class="signature">
+        — Your old friend 🫂
+    </p>
+
+</section>
+
+
+        <!-- PLACEHOLDER FOR NEXT PART -->
+        <section id="things" class="screen">
+
+    <p class="small-text">JUST BETWEEN US</p>
+
+    <div class="heart">♡</div>
+
+    <h2>
+        10 things I never<br>
+        want you to doubt.
+    </h2>
+
+    <div class="memory-card">
+
+        <span id="memoryNumber">01 / 10</span>
+
+        <p id="memoryText">
+            Your place in my life didn't disappear
+            just because my life changed.
+        </p>
+
+    </div>
+
+    <button onclick="nextMemory()">
+        Next one →
+    </button>
+
+</section>
+<section id="checkin" class="screen">
+
+    <p class="small-text">NOW YOUR TURN</p>
+
+    <div class="heart">🫂</div>
+
+    <h2>
+        I want to hear<br>
+        your side too.
+    </h2>
+
+    <p class="text">
+        This isn't a test, and there are no wrong answers.
+        I genuinely want to know how our friendship feels to you.
+    </p>
+
+    <button onclick="nextScreen('question1')">
+        I'm ready →
+    </button>
+
+</section>
+<!-- QUESTION 1 -->
+<section id="question1" class="screen">
+
+    <p class="small-text">HONESTLY...</p>
+
+    <h2>
+        Do you currently feel<br>
+        I've become distant?
+    </h2>
+
+    <div class="choice-container">
+        <button class="choice" onclick="answer(1, 'Not really ❤️', 'question2')">
+            Not really ❤️
+        </button>
+
+        <button class="choice" onclick="answer(1, 'A little', 'question2')">
+            A little
+        </button>
+
+        <button class="choice" onclick="answer(1, 'Yes, honestly', 'question2')">
+            Yes, honestly
+        </button>
+    </div>
+
+</section>
+
+
+<!-- QUESTION 2 -->
+<section id="question2" class="screen">
+
+    <p class="small-text">BE HONEST WITH ME</p>
+
+    <h2>
+        Do you ever feel<br>
+        replaced?
+    </h2>
+
+    <div class="choice-container">
+
+        <button class="choice" onclick="answer(2, 'No ❤️', 'question3')">
+            No ❤️
+        </button>
+
+        <button class="choice" onclick="answer(2, 'Sometimes', 'question3')">
+            Sometimes
+        </button>
+
+        <button class="choice" onclick="answer(2, 'Yes', 'question3')">
+            Yes
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- QUESTION 3 -->
+<section id="question3" class="screen">
+
+    <p class="small-text">I REALLY WANT TO KNOW</p>
+
+    <h2>
+        Do you feel comfortable<br>
+        telling me when you're hurt?
+    </h2>
+
+    <div class="choice-container">
+
+        <button class="choice" onclick="answer(3, 'Always 🫂', 'question4')">
+            Always 🫂
+        </button>
+
+        <button class="choice" onclick="answer(3, 'Sometimes', 'question4')">
+            Sometimes
+        </button>
+
+        <button class="choice" onclick="answer(3, 'Not really', 'question4')">
+            Not really
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- QUESTION 4 -->
+<section id="question4" class="screen">
+
+    <p class="small-text">YOUR TURN</p>
+
+    <h2>
+        What do you miss<br>
+        most about us?
+    </h2>
+
+    <textarea
+        id="missAnswer"
+        class="answer-box"
+        placeholder="Tell me honestly..."
+        maxlength="300">
+    </textarea>
+
+    <button onclick="saveTextAnswer()">
+        Continue →
+    </button>
+
+</section>
+<section id="finalCheck" class="screen">
+
+    <div class="heart">🫂</div>
+
+    <p class="small-text">ONE LAST QUESTION</p>
+
+    <h2>
+        Where do you think<br>
+        our friendship is right now?
+    </h2>
+
+    <div class="choice-container">
+
+        <button class="choice health-option"
+            data-health="🌱 We need some healing">
+            🌱 We need some healing
+        </button>
+
+        <button class="choice health-option"
+            data-health="💗 We're doing okay">
+            💗 We're doing okay
+        </button>
+
+        <button class="choice health-option"
+            data-health="🫶 We're still strong">
+            🫶 We're still strong
+        </button>
+
+        <button class="choice health-option"
+            data-health="♾️ We're unbreakable">
+            ♾️ We're unbreakable
+        </button>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
